@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/d3c27014aa4b483fa2e94f4d235d13b3/artifacts
+end_time: 1762814046286
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: d3c27014aa4b483fa2e94f4d235d13b3
+run_name: carefree-shoat-246
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762814029216
+status: 3
+tags: []
+user_id: leyla

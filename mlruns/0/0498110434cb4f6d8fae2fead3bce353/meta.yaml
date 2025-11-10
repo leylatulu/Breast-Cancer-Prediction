@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/0498110434cb4f6d8fae2fead3bce353/artifacts
+end_time: 1762810014260
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 0498110434cb4f6d8fae2fead3bce353
+run_name: blushing-crow-803
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762809987673
+status: 3
+tags: []
+user_id: leyla

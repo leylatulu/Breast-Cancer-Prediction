@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/e530d1e4f826489cbc8018bbd272696a/artifacts
+end_time: 1762807728618
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: e530d1e4f826489cbc8018bbd272696a
+run_name: honorable-asp-860
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762807704004
+status: 3
+tags: []
+user_id: leyla

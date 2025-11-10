@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/d245f1b457654f7283f613b2576d3f29/artifacts
+end_time: 1762814046286
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: d245f1b457654f7283f613b2576d3f29
+run_name: upset-colt-478
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762814029216
+status: 3
+tags: []
+user_id: leyla

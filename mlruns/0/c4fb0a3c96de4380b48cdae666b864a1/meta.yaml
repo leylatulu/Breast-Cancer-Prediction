@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/c4fb0a3c96de4380b48cdae666b864a1/artifacts
+end_time: 1762814069750
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: c4fb0a3c96de4380b48cdae666b864a1
+run_name: abundant-kit-295
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762814053990
+status: 3
+tags: []
+user_id: leyla

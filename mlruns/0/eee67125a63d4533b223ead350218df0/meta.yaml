@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/eee67125a63d4533b223ead350218df0/artifacts
+end_time: 1762810014260
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: eee67125a63d4533b223ead350218df0
+run_name: honorable-rat-942
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762809987673
+status: 3
+tags: []
+user_id: leyla

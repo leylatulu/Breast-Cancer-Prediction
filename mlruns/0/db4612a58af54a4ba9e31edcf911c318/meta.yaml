@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/db4612a58af54a4ba9e31edcf911c318/artifacts
+end_time: 1762807728618
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: db4612a58af54a4ba9e31edcf911c318
+run_name: tasteful-trout-867
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762807704004
+status: 3
+tags: []
+user_id: leyla

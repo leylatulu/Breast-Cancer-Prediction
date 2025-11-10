@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/47cd27c724b74f84a531cefd0e1a169b/artifacts
+end_time: 1762807759142
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 47cd27c724b74f84a531cefd0e1a169b
+run_name: placid-wolf-566
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762807738024
+status: 3
+tags: []
+user_id: leyla

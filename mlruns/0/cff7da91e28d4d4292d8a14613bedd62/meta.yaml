@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/cff7da91e28d4d4292d8a14613bedd62/artifacts
+end_time: 1762814069750
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: cff7da91e28d4d4292d8a14613bedd62
+run_name: skittish-lynx-78
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762814053990
+status: 3
+tags: []
+user_id: leyla

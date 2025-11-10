@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/d7b619ed24ff487da45e69aae7c08eec/artifacts
+end_time: 1762807759142
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: d7b619ed24ff487da45e69aae7c08eec
+run_name: amusing-sheep-472
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762807738024
+status: 3
+tags: []
+user_id: leyla

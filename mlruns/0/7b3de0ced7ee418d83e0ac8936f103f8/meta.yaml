@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/7b3de0ced7ee418d83e0ac8936f103f8/artifacts
+end_time: 1762807759142
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 7b3de0ced7ee418d83e0ac8936f103f8
+run_name: indecisive-tern-813
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762807738024
+status: 3
+tags: []
+user_id: leyla

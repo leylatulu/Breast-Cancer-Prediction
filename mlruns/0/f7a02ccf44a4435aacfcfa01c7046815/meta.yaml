@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/f7a02ccf44a4435aacfcfa01c7046815/artifacts
+end_time: 1762810050372
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: f7a02ccf44a4435aacfcfa01c7046815
+run_name: beautiful-quail-750
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762810027256
+status: 3
+tags: []
+user_id: leyla

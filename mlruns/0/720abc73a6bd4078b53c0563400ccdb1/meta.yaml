@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/720abc73a6bd4078b53c0563400ccdb1/artifacts
+end_time: 1762813889196
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 720abc73a6bd4078b53c0563400ccdb1
+run_name: Logistic_Regression
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762813866455
+status: 3
+tags: []
+user_id: leyla

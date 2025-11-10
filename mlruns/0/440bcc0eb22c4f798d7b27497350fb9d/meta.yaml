@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/440bcc0eb22c4f798d7b27497350fb9d/artifacts
+end_time: 1762814053861
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 440bcc0eb22c4f798d7b27497350fb9d
+run_name: KNN_Hyperparameter_Tuning
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762814029216
+status: 3
+tags: []
+user_id: leyla

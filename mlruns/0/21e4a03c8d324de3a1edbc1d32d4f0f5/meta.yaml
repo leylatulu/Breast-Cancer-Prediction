@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/21e4a03c8d324de3a1edbc1d32d4f0f5/artifacts
+end_time: 1762814069750
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 21e4a03c8d324de3a1edbc1d32d4f0f5
+run_name: fun-snipe-759
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762814053990
+status: 3
+tags: []
+user_id: leyla

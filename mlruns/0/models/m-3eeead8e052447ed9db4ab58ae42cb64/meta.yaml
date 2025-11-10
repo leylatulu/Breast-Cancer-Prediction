@@ -1,0 +1,10 @@
+artifact_location: mlflow-artifacts:/0/models/m-3eeead8e052447ed9db4ab58ae42cb64/artifacts
+creation_timestamp: 1762809943854
+experiment_id: '0'
+last_updated_timestamp: 1762809953221
+model_id: m-3eeead8e052447ed9db4ab58ae42cb64
+model_type: ''
+name: logistic_regression_model
+source_run_id: d048f8a3c525406c9220aecbb630d588
+status: 2
+status_message: null

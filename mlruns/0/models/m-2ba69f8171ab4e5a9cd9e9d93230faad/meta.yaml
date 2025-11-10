@@ -1,0 +1,10 @@
+artifact_location: mlflow-artifacts:/0/models/m-2ba69f8171ab4e5a9cd9e9d93230faad/artifacts
+creation_timestamp: 1762814065816
+experiment_id: '0'
+last_updated_timestamp: 1762814069726
+model_id: m-2ba69f8171ab4e5a9cd9e9d93230faad
+model_type: ''
+name: best_estimator
+source_run_id: 1e8b9c67be30496cacfa28b45ae92bf4
+status: 2
+status_message: null

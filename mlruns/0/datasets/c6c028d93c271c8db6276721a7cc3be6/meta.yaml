@@ -1,0 +1,9 @@
+digest: d39fa6a3
+name: dataset
+profile: '{"features_shape": [171, 30], "features_size": 5130, "features_nbytes":
+  41040}'
+schema: '{"mlflow_tensorspec": {"features": "[{\"type\": \"tensor\", \"tensor-spec\":
+  {\"dtype\": \"float64\", \"shape\": [-1, 30]}}]", "targets": null}}'
+source: '{"tags": {"mlflow.user": "leyla", "mlflow.source.name": "breast_cancer.py",
+  "mlflow.source.type": "LOCAL", "mlflow.source.git.commit": "4c2e07f8457eed11f2e63d92784793d19d950384"}}'
+source_type: code

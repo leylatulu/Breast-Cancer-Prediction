@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/8eb010d75a5445a092cafb51353af100/artifacts
+end_time: 1762814069750
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 8eb010d75a5445a092cafb51353af100
+run_name: amazing-mule-976
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762814053990
+status: 3
+tags: []
+user_id: leyla

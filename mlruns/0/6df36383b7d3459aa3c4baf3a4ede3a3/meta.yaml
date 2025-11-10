@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/6df36383b7d3459aa3c4baf3a4ede3a3/artifacts
+end_time: 1762810014260
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 6df36383b7d3459aa3c4baf3a4ede3a3
+run_name: industrious-dog-481
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762809987673
+status: 3
+tags: []
+user_id: leyla

@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/9bb2d8f637fa47f786e233f2def16160/artifacts
+end_time: 1762807728618
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 9bb2d8f637fa47f786e233f2def16160
+run_name: peaceful-rook-466
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762807704004
+status: 3
+tags: []
+user_id: leyla

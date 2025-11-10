@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/3e0ac1d93be94945a49e457e37350f83/artifacts
+end_time: 1762807728618
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 3e0ac1d93be94945a49e457e37350f83
+run_name: bemused-turtle-831
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762807704004
+status: 3
+tags: []
+user_id: leyla

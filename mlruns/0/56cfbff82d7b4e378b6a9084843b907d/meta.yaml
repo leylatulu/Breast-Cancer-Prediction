@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/56cfbff82d7b4e378b6a9084843b907d/artifacts
+end_time: 1762807759142
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 56cfbff82d7b4e378b6a9084843b907d
+run_name: youthful-boar-208
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762807738024
+status: 3
+tags: []
+user_id: leyla

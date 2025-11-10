@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/d81f049a231e41cba1c0627906f4b345/artifacts
+end_time: 1762807728618
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: d81f049a231e41cba1c0627906f4b345
+run_name: tasteful-newt-400
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762807704004
+status: 3
+tags: []
+user_id: leyla

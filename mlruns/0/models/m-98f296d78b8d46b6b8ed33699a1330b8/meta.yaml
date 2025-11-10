@@ -1,0 +1,10 @@
+artifact_location: mlflow-artifacts:/0/models/m-98f296d78b8d46b6b8ed33699a1330b8/artifacts
+creation_timestamp: 1762807698804
+experiment_id: '0'
+last_updated_timestamp: 1762807703812
+model_id: m-98f296d78b8d46b6b8ed33699a1330b8
+model_type: ''
+name: knn_model
+source_run_id: fedee60b09e048978b046e27fb4eeed2
+status: 2
+status_message: null

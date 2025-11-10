@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/ca1c4e43323b48b0b03e46f0c38d89fc/artifacts
+end_time: 1762810050372
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: ca1c4e43323b48b0b03e46f0c38d89fc
+run_name: upset-owl-720
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762810027256
+status: 3
+tags: []
+user_id: leyla

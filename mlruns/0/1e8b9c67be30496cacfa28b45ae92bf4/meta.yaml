@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/1e8b9c67be30496cacfa28b45ae92bf4/artifacts
+end_time: 1762814080528
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 1e8b9c67be30496cacfa28b45ae92bf4
+run_name: KNN_PCA
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762814053990
+status: 3
+tags: []
+user_id: leyla

@@ -1,0 +1,20 @@
+# Sanal ortamı kopyalama
+venv/
+
+# MLflow kayıtlarını kopyalama
+mlruns/
+
+# DVC önbelleğini ve ayarlarını kopyalama
+.dvc/
+.dvcignore
+
+# Git ayarlarını kopyalama
+.git/
+.gitignore
+
+# Python önbellek dosyaları
+__pycache__/
+*.pyc
+
+# VS Code ayarları (eğer kullanıyorsanız)
+.vscode/

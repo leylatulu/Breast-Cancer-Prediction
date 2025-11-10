@@ -1,0 +1,10 @@
+digest: db349f61
+name: dataset
+profile: '{"features_shape": [397, 2], "features_size": 794, "features_nbytes": 6352,
+  "targets_shape": [397], "targets_size": 397, "targets_nbytes": 3176}'
+schema: '{"mlflow_tensorspec": {"features": "[{\"type\": \"tensor\", \"tensor-spec\":
+  {\"dtype\": \"float64\", \"shape\": [-1, 2]}}]", "targets": "[{\"type\": \"tensor\",
+  \"tensor-spec\": {\"dtype\": \"int64\", \"shape\": [-1]}}]"}}'
+source: '{"tags": {"mlflow.user": "leyla", "mlflow.source.name": "breast_cancer.py",
+  "mlflow.source.type": "LOCAL", "mlflow.source.git.commit": "4c2e07f8457eed11f2e63d92784793d19d950384"}}'
+source_type: code

@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/945c15c2ef6a441fa2dec9b4bb853445/artifacts
+end_time: 1762807690190
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 945c15c2ef6a441fa2dec9b4bb853445
+run_name: Decision_Tree
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762807676209
+status: 3
+tags: []
+user_id: leyla
